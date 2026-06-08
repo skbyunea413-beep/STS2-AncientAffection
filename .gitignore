@@ -1,0 +1,10 @@
+.buildcheck/
+src/.godot/
+src/bin/
+src/obj/
+src/.mono/
+dist/
+*.user
+*.suo
+*.tmp
+*.bak
