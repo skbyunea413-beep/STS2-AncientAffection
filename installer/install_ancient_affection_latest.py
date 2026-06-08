@@ -566,13 +566,24 @@ def cleanup_stray_extracts(mods_dir: Path, backup_root: Path, dry_run: bool) -> 
             backup_folder(folder, backup_root)
 
 
-def install_zip(zip_path: Path, mods_dir: Path, folder_name: str) -> Path:
+def validate_manifest_id(source: Path, expected_id: str) -> None:
+    manifest = read_manifest(source)
+    actual_id = manifest.get("id") if manifest else None
+    if actual_id != expected_id:
+        fail(
+            ko("\\uc124\\uce58 \\ud30c\\uc77c\\uc758 manifest id\\uac00 \\uc608\\uc0c1\\uacfc \\ub2e4\\ub985\\ub2c8\\ub2e4: ")
+            + f"expected={expected_id}, actual={actual_id or '-'}, source={source}"
+        )
+
+
+def install_zip(zip_path: Path, mods_dir: Path, folder_name: str, expected_id: str) -> Path:
     temp_extract = Path(tempfile.mkdtemp(prefix="ancient_affection_extract_"))
     try:
         with zipfile.ZipFile(zip_path) as archive:
             archive.extractall(temp_extract)
         children = [path for path in temp_extract.iterdir() if path.name != "__MACOSX"]
         source = children[0] if len(children) == 1 and children[0].is_dir() else temp_extract
+        validate_manifest_id(source, expected_id)
         target = mods_dir / folder_name
         if target.exists():
             shutil.rmtree(target)
@@ -679,28 +690,28 @@ def install_all(mods_dir: Path, backup_root: Path, force_mod: bool, dry_run: boo
         row("[DRY]", "Install", ko("\\ub2e4\\uc6b4\\ub85c\\ub4dc\\uc640 \\uad50\\uccb4\\ub97c \\uac74\\ub108\\ub701\\ub2c8\\ub2e4"))
         return
 
-    tasks: list[tuple[str, dict[str, Any], Path, str, list[Path]]] = []
+    tasks: list[tuple[str, dict[str, Any], Path, str, str, list[Path]]] = []
     with tempfile.TemporaryDirectory(prefix="ancient_affection_download_") as temp:
         temp_dir = Path(temp)
         if mod_needs_install:
-            tasks.append(("Ancient", mod_asset, temp_dir / mod_asset["name"], MOD_FOLDER, mod_dirs))
+            tasks.append(("Ancient", mod_asset, temp_dir / mod_asset["name"], MOD_FOLDER, MOD_ID, mod_dirs))
         if base_needs_install:
-            tasks.append(("BaseLib", base_asset, temp_dir / base_asset["name"], f"BaseLib.{base_version}", base_dirs))
+            tasks.append(("BaseLib", base_asset, temp_dir / base_asset["name"], f"BaseLib.{base_version}", "BaseLib", base_dirs))
         if ritsu_needs_install:
-            tasks.append(("RitsuLib", ritsu_asset, temp_dir / ritsu_asset["name"], "STS2-RitsuLib", ritsu_dirs))
+            tasks.append(("RitsuLib", ritsu_asset, temp_dir / ritsu_asset["name"], "STS2-RitsuLib", "STS2-RitsuLib", ritsu_dirs))
 
         if not tasks:
             row("[DONE]", "Install", ko("\\uc774\\ubbf8 \\ubaa8\\ub450 \\ucd5c\\uc2e0\\uc785\\ub2c8\\ub2e4"))
         else:
-            for label, asset, path, _, _ in tasks:
+            for label, asset, path, _, _, _ in tasks:
                 row("[GET]", label, str(asset.get("name")))
                 download(asset["browser_download_url"], path)
 
-            for label, _, path, folder_name, installed_dirs in tasks:
+            for label, _, path, folder_name, expected_id, installed_dirs in tasks:
                 for folder in installed_dirs:
                     if folder.exists():
                         backup_folder(folder, backup_root)
-                installed = install_zip(path, mods_dir, folder_name)
+                installed = install_zip(path, mods_dir, folder_name, expected_id)
             row("[OK]", label, ko("\\uc124\\uce58 \\uc644\\ub8cc: ") + str(installed))
 
     update_mod_dependencies(mods_dir, base_version, ritsu_version, dry_run=False)
