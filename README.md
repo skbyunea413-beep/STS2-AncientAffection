@@ -1,28 +1,47 @@
 # AncientAffection
 
-AncientAffection adds profile-persistent affection interactions for Slay the Spire 2 ancient events.
+AncientAffection adds profile-persistent affection interactions, multi-branch Ancient story conversations, and the Vakuu Boss Fight for Slay the Spire 2.
+
+## Highlights
+
+- **Per-Character Affection & Ancient Story Conversations**: Dedicated affection progression and multi-branch Ironclad story arcs across **Neow**, **The Architect**, and **Vakuu** (including the Resistance gauge, Mercy vs. permanent Obliteration branches, marriage/red affection choices, and persistent profile progress).
+- **Vakuu Boss Fight (`VAKUU_BOSS_FIGHT`)**: Full Spine 4.2.43 boss animations, custom VFX and voice/SFX audio, the **"First Demon" pre-combat duel event**, and seamless post-victory story resume.
+- **4-Language Readability Overhaul (`kor` / `eng` / `zhs` / `jpn`)**: Crisp single-line option titles and descriptions paired with native sequential multi-bubble dialogues across all four supported languages.
+- **Dual-Branch Support**: Shipped for both **Slay the Spire 2 Public Beta (`0.114.0`)** and **Normal/Stable (`0.107.1`)**.
+
+## Dependencies
+
+- **BaseLib 3.2.0 or newer** (Steam Workshop ID: `3737335127`)
+  - *`STS2-RitsuLib` is no longer required.*
 
 ## Install
 
-Subscribe to Ancient Affection and its required dependencies on Steam Workshop. Steam keeps the installed Workshop copies updated.
+### Option 1: Steam Workshop (Recommended)
+
+Subscribe to **Ancient Affection** and **BaseLib** on Steam Workshop. Steam keeps the Workshop copies updated automatically:
 
 - Ancient Affection Workshop item: `3750930021`
 - BaseLib dependency: `3737335127`
-- STS2-RitsuLib dependency: `3747602295`
 
-## Legacy installer
+### Option 2: Manual Install via GitHub Releases
 
-The files under `installer` are retained only as historical artifacts from the pre-Workshop distribution method. They are not the current installation or release path.
+Download the release archive matching your Slay the Spire 2 game branch from the [GitHub Releases](https://github.com/skbyunea413-beep/STS2-AncientAffection/releases) page:
 
-The old installer was run with:
+- **Public Beta (`0.114.0`)**: `AncientAffection-Beta-0.114.0.zip`
+- **Normal / Stable (`0.107.1`)**: `AncientAffection-Stable-0.107.1.zip`
 
-```bat
-installer\딸깍 고대 호감도 모드 설치.cmd
+Extract the `AncientAffection/` folder (containing `AncientAffection.dll`, `AncientAffection.json`, and `AncientAffection.pck`) directly into your game's `mods/` directory:
+
+```text
+<Slay the Spire 2>/mods/AncientAffection/
+  ├── AncientAffection.dll
+  ├── AncientAffection.json
+  └── AncientAffection.pck
 ```
 
-It checks GitHub releases for AncientAffection, BaseLib, and RitsuLib and installs them into the manual mods folder. Do not use it to validate current Workshop releases.
+Ensure **BaseLib 3.2.0+** is also installed (via Steam Workshop or `<Slay the Spire 2>/mods/BaseLib/`).
 
-Backups are written outside the game `mods` folder so Slay the Spire 2 will not detect backup files as mods.
+## Local Development & Branch Switching
 
 For local development and branch switching, use the manual runtime mod folder:
 
@@ -32,7 +51,7 @@ The Steam subscribed Workshop copy is only for checking the result after an actu
 
 `Y:\SteamLibrary\steamapps\workshop\content\2868840\3750930021`
 
-For branch-specific local testing, switch the manual runtime copy with:
+Switch the local manual runtime copy with:
 
 ```powershell
 tools\switch_runtime.ps1 stable
@@ -43,7 +62,7 @@ tools\switch_runtime.ps1 status
 
 The switcher writes to `Y:\SteamLibrary\steamapps\common\Slay the Spire 2\mods\AncientAffection` by default and stores backups outside the game mod folder under `runtime_swaps\backups`. Use `-Target workshop` only when the Workshop item is still subscribed and the subscribed content folder is the intended runtime.
 
-After feature work, prepare both game-version payloads with:
+Prepare both game-version payloads with:
 
 ```powershell
 tools\prepare_all_branches.ps1
@@ -53,20 +72,10 @@ Use `-SkipExport` for code-only changes, and `-InstallRuntime -RuntimeBranch sta
 
 The beta payload requires beta API reference DLLs. If the installed game is on the stable branch, switch STS2 to beta first or pass `-BetaSts2ReferenceDir`.
 
-The current Workshop release procedure is documented in `docs/WORKSHOP_RELEASE.md`.
-
-Development builds reference BaseLib and the game-version-matched RitsuLib directly from their Steam Workshop subscription folders. This repository does not contain local copies of either dependency. The `refs` directory contains only STS2 and Harmony API snapshots for stable/beta compilation.
-
-## Dependencies
-
-- BaseLib 3.2.0 or newer
-- STS2-RitsuLib 0.4.46 or newer
+Development builds reference BaseLib directly from its Steam Workshop subscription folder. The `refs` directory (gitignored) holds local STS2 and Harmony API snapshots for stable/beta compilation. See `docs/WORKSHOP_RELEASE.md` for the Workshop release procedure.
 
 ## Multiplayer Stability
 
-Gameplay-affecting affection choices should be deterministic and synchronized.
-Normal affection relic rewards use sorted canonical model IDs, stable player
-keys, and a compact `PlayerChoiceResult` payload so remote peers can apply the
-encoded result instead of rerolling locally.
+Gameplay-affecting affection choices are deterministic and synchronized. Normal affection relic rewards use sorted canonical model IDs, stable player keys, and a compact `PlayerChoiceResult` payload so remote peers apply the encoded result instead of rerolling locally.
 
 See `docs/MULTIPLAYER_STABILITY_PLAN.md` for the active checklist.
