@@ -1,0 +1,30 @@
+{
+  "appId": 2868840,
+  "itemId": 3750930021,
+  "localizations": [
+    {
+      "language": "english",
+      "title": "Ancient Affection",
+      "descriptionFile": "workshop_description_en.md",
+      "changeNote": "[STABLE] Updated for Slay the Spire 2 normal branch 0.107.1 (Public Beta targets 0.114.0).\n- Added per-character affection tracking and multi-branch Ancient story conversations for Ironclad across Neow, The Architect, and Vakuu (Resistance gauge, Mercy vs. permanent Obliteration).\n- Added the new Vakuu Boss Fight (VAKUU_BOSS_FIGHT) with full Spine 4.2.43 animations, custom VFX/audio, First Demon pre-combat duel event, and seamless post-victory story resume.\n- Overhauled UI and dialogue readability: crisp 1-line option descriptions and native sequential multi-bubble dialogues across EN/KR/ZHS/JPN.\n- Removed the STS2-RitsuLib dependency (BaseLib 3.2.0+ only) and eliminated custom Godot.Node subclasses for stability on both 0.107.1 and 0.114.0."
+    },
+    {
+      "language": "koreana",
+      "title": "고대의존재 호감도 추가 모드",
+      "descriptionFile": "workshop_description_ko.md",
+      "changeNote": "[STABLE] Slay the Spire 2 정식 브랜치 0.107.1 대응 업데이트 (Public Beta는 0.114.0 대상).\n- 캐릭터별 호감도 저장 및 아이언클래드 다분기 고대의 존재 스토리 대화 추가 (니오우·아키텍트·바쿠 서사, 저항 게이지, 자비 구원 및 영구 말살 분기).\n- 신규 바쿠 보스전(VAKUU_BOSS_FIGHT) 추가: Spine 4.2.43 풀 애니메이션, 전용 이펙트·사운드, '최초의 악마' 대결 이벤트 및 승리 후 서사 복귀.\n- UI 및 대사 가독성 전면 개선: 4개 언어(한국어·영어·중국어 간체·일본어) 전체 선택지 1줄 정리 및 네이티브 순차 말풍선 분할.\n- STS2-RitsuLib 의존성 제거(BaseLib 3.2.0+ 단독) 및 커스텀 Godot.Node 서브클래스 제거로 Stable 0.107.1 / Beta 0.114.0 안정성 강화."
+    },
+    {
+      "language": "schinese",
+      "title": "远古好感度",
+      "descriptionFile": "workshop_description_zhs.md",
+      "changeNote": "[STABLE] 已适配《杀戮尖塔2》正式分支 0.107.1（Public Beta 面向 0.114.0）。\n- 新增按角色独立记录好感度，以及铁甲战士跨涅奥、建筑师与瓦库的多分支远古剧情对话（含抗拒值、慈悲救赎与永久抹杀分支）。\n- 新增瓦库首领战（VAKUU_BOSS_FIGHT）：完整 Spine 4.2.43 动画、专属特效/音效、“最初的恶魔”战前对决事件与战后剧情衔接。\n- 全面优化界面与对话可读性：中/英/韩/日四语选项描述统一精简为单行，长对话改为原生分段气泡逐句播放。\n- 移除 STS2-RitsuLib 依赖（仅需 BaseLib 3.2.0+），并移除自定义 Godot.Node 子类以提升 0.107.1 与 0.114.0 稳定性。"
+    },
+    {
+      "language": "japanese",
+      "title": "古代の存在 好感度追加MOD",
+      "descriptionFile": "workshop_description_jpn.md",
+      "changeNote": "[STABLE] 『Slay the Spire 2』通常ブランチ 0.107.1 に対応しました（Public Beta は 0.114.0 対象）。\n- キャラクター別の好感度管理と、アイアンクラッド用の多分岐古代の存在ストーリー会話（ネオー・アーキテクト・ヴァクー、抵抗ゲージ、慈悲／永久抹殺分岐）を追加しました。\n- 新ボス戦「ヴァクー（VAKUU_BOSS_FIGHT）」を追加：Spine 4.2.43 フルアニメーション、専用VFX/サウンド、「最初の悪魔」決闘イベント、勝利後のストーリー再開に対応。\n- UI・会話の可読性を全面改善：日・英・韓・簡体字中国語の全選択肢説明を1行に統一し、長文セリフをネイティブ連続吹き出しへ分割しました。\n- STS2-RitsuLib 依存を削除（BaseLib 3.2.0+ のみ）し、カスタム Godot.Node サブクラスを排除して 0.107.1 / 0.114.0 両版の安定性を向上しました。"
+    }
+  ]
+}

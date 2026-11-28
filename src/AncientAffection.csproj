@@ -13,22 +13,40 @@
 
     <PropertyGroup>
         <NoWarn>$(NoWarn);MSB3270;STS001;STS003;STS004;CS0618;CS0672</NoWarn>
+        <CopyToManualModsOnBuild>false</CopyToManualModsOnBuild>
     </PropertyGroup>
 
-    <ItemGroup Condition="Exists('$(Sts2DataDir)')">
+    <PropertyGroup>
+        <Sts2ReleaseInfoPath>$(Sts2Path)/release_info.json</Sts2ReleaseInfoPath>
+        <Sts2GameVersion Condition="'$(Sts2GameVersion)' == '' and Exists('$(Sts2ReleaseInfoPath)')">$([System.Text.RegularExpressions.Regex]::Match($([System.IO.File]::ReadAllText('$(Sts2ReleaseInfoPath)')), '&quot;version&quot;\s*:\s*&quot;v?([^&quot;]+)&quot;').Groups[1].Value)</Sts2GameVersion>
+        <DefineConstants Condition="'$(Sts2GameVersion)' != '0.107.1'">$(DefineConstants);STS2_BETA_API</DefineConstants>
+        <DefineConstants Condition="$([MSBuild]::VersionGreaterThanOrEquals('$(Sts2GameVersion)', '0.109.0'))">$(DefineConstants);STS2_109_API</DefineConstants>
+        <DefineConstants Condition="$([MSBuild]::VersionGreaterThanOrEquals('$(Sts2GameVersion)', '0.114.0'))">$(DefineConstants);STS2_114_API</DefineConstants>
+        <WorkshopContentRoot Condition="'$(WorkshopContentRoot)' == '' and Exists('$(Sts2Path)/../../workshop/content/2868840')">$([System.IO.Path]::GetFullPath('$(Sts2Path)/../../workshop/content/2868840'))</WorkshopContentRoot>
+        <BaseLibPath Condition="'$(BaseLibPath)' == ''">$(WorkshopContentRoot)/3737335127/BaseLib/BaseLib.dll</BaseLibPath>
+        <StableSts2ReferenceDir Condition="'$(StableSts2ReferenceDir)' == ''">$(MSBuildProjectDirectory)/../refs/stable/0.107.1</StableSts2ReferenceDir>
+        <BetaSts2ReferenceDir Condition="'$(BetaSts2ReferenceDir)' == '' and '$(Sts2GameVersion)' != ''">$(MSBuildProjectDirectory)/../refs/beta/$(Sts2GameVersion)</BetaSts2ReferenceDir>
+        <Sts2ReferenceDir Condition="'$(Sts2ReferenceDir)' == '' and '$(Sts2GameVersion)' == '0.107.1' and Exists('$(StableSts2ReferenceDir)/sts2.dll')">$(StableSts2ReferenceDir)</Sts2ReferenceDir>
+        <Sts2ReferenceDir Condition="'$(Sts2ReferenceDir)' == '' and '$(Sts2GameVersion)' != '0.107.1' and Exists('$(BetaSts2ReferenceDir)/sts2.dll')">$(BetaSts2ReferenceDir)</Sts2ReferenceDir>
+        <Sts2ReferenceDir Condition="'$(Sts2ReferenceDir)' == ''">$(Sts2DataDir)</Sts2ReferenceDir>
+    </PropertyGroup>
+
+    <ItemGroup Condition="Exists('$(Sts2ReferenceDir)')">
         <Reference Include="0Harmony">
-            <HintPath>$(Sts2DataDir)/0Harmony.dll</HintPath>
+            <HintPath>$(Sts2ReferenceDir)/0Harmony.dll</HintPath>
             <Private>false</Private>
         </Reference>
         <Reference Include="sts2">
-            <HintPath>$(Sts2DataDir)/sts2.dll</HintPath>
+            <HintPath>$(Sts2ReferenceDir)/sts2.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="BaseLib">
+            <HintPath>$(BaseLibPath)</HintPath>
             <Private>false</Private>
         </Reference>
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Alchyr.Sts2.BaseLib" Version="3.1.8" PrivateAssets="All" />
-        <PackageReference Include="STS2.RitsuLib" Version="0.4.6" PrivateAssets="All" />
         <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="All" />
         <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*" />
         <AdditionalFiles Include="AncientAffection/localization/**/*.json" />
@@ -47,10 +65,13 @@
 
     <Target Name="CheckDependencyPaths">
         <Error Text="Slay the Spire 2 data not found at path '$(Sts2DataDir)'" Condition="'$(Sts2DataDir)' == '' or !Exists('$(Sts2DataDir)')" />
+        <Error Text="Slay the Spire 2 reference assemblies not found at path '$(Sts2ReferenceDir)'" Condition="'$(Sts2ReferenceDir)' == '' or !Exists('$(Sts2ReferenceDir)')" />
+        <Error Text="Workshop BaseLib not found. Expected '$(BaseLibPath)'. Subscribe/update Workshop item 3737335127 or set WorkshopContentRoot." Condition="'$(BaseLibPath)' == '' or !Exists('$(BaseLibPath)')" />
+        <Message Text="Building against STS2 $(Sts2GameVersion), Workshop BaseLib $(BaseLibPath), game refs $(Sts2ReferenceDir)." Importance="high" />
     </Target>
 
-    <Target Name="CopyToModsFolderOnBuild" AfterTargets="PostBuildEvent">
-        <Message Text="Copying .dll and manifest to mods folder." Importance="high" />
+    <Target Name="CopyToModsFolderOnBuild" AfterTargets="PostBuildEvent" Condition="'$(CopyToManualModsOnBuild)' == 'true'">
+        <Message Text="Copying .dll and manifest to manual mods folder." Importance="high" />
         <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModsPath)$(MSBuildProjectName)/" />
         <Copy SourceFiles="$(AssemblyName).json" DestinationFolder="$(ModsPath)$(MSBuildProjectName)/" />
     </Target>

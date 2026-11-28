@@ -1,0 +1,312 @@
+{
+  "source": "https://spire-codex.com/api/events?lang=jpn",
+  "language": "jpn",
+  "generatedAt": "2026-06-25T16:48:09",
+  "note": "Short official Japanese Ancient dialogue samples for localization style reference.",
+  "ancients": [
+    {
+      "id": "NEOW",
+      "name": "ネオー",
+      "epithet": "復活の母（追放されし者）",
+      "act": "Act 1 - Overgrowth / Underdocks",
+      "description": "[sine]私が…… お前を…… “作り直した”……\n…… 行け…… 上へ………… [/sine]",
+      "dialogueGroups": [
+        "Returning",
+        "Defect",
+        "Ironclad",
+        "Necrobinder",
+        "Regent",
+        "Silent",
+        "First Visit"
+      ],
+      "samples": [
+        {
+          "group": "First Visit",
+          "speaker": "ancient",
+          "text": "[sine]私が…… お前を…… “作り直した”……\n…… 行け…… 上へ………… [/sine]"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "[sine]…… また…… 会ったな…… [/sine]"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "[sine]…… 目覚めよ……\n…… 目覚めるのだ………… [/sine]"
+        },
+        {
+          "group": "Ironclad",
+          "speaker": "ancient",
+          "text": "[sine]…… 立ち上がれ…… 我が戦士よ……\n…… 再び…… 戦いの時…… [/sine]"
+        }
+      ]
+    },
+    {
+      "id": "OROBAS",
+      "name": "オロバス",
+      "epithet": "生きた虹",
+      "act": "Act 2 - Hive",
+      "description": "ニンギョウ！ ニンギョウ！！ コンナウエマデキタ！？ コレモッテケ、モッテケ！",
+      "dialogueGroups": [
+        "Returning",
+        "Defect",
+        "Ironclad",
+        "Necrobinder",
+        "Regent",
+        "Silent",
+        "First Visit"
+      ],
+      "samples": [
+        {
+          "group": "First Visit",
+          "speaker": "ancient",
+          "text": "ニンギョウ！ ニンギョウ！！ コンナウエマデキタ！？ コレモッテケ、モッテケ！"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "コレタメシテ！！"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "トテモイイモノ、ミツケタ！！ ミテミテ！"
+        },
+        {
+          "group": "Ironclad",
+          "speaker": "ancient",
+          "text": "アイアンクラッド！？ ドウシテ？？ コワイ。 トテモコワイ！！"
+        }
+      ]
+    },
+    {
+      "id": "NONUPEIPE",
+      "name": "ノヌペイペ",
+      "epithet": "美と幸運の化身",
+      "act": "Act 3 - Glory",
+      "description": "お客さんなんて千年ぶりかしら！\n随分と地味な格好じゃん。 ほら、カワイイ服を着せてあげる。",
+      "dialogueGroups": [
+        "Returning",
+        "Defect",
+        "Ironclad",
+        "Necrobinder",
+        "Regent",
+        "Silent",
+        "First Visit"
+      ],
+      "samples": [
+        {
+          "group": "First Visit",
+          "speaker": "ancient",
+          "text": "お客さんなんて千年ぶりかしら！\n随分と地味な格好じゃん。 ほら、カワイイ服を着せてあげる。"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "イカレ野郎が頂上で待っているわ。 あたしの力でやっちゃいなさい。"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "あたしに会うために、遠くからよく来たものね！\nもっとこっち来なよ、祝福あげちゃう。"
+        },
+        {
+          "group": "Ironclad",
+          "speaker": "ancient",
+          "text": "あ、アイアンクラッドじゃん。 やっとあたしのとこ来たんだ。\n前に出なよ、チカラを授けてあげる。"
+        }
+      ]
+    },
+    {
+      "id": "PAEL",
+      "name": "パエル",
+      "epithet": "溶けゆくドラゴン",
+      "act": "Act 2 - Hive",
+      "description": "操り人形が来たのか。\n父様の様子を見てきてくれないか？ 私はもう眠くて…… ",
+      "dialogueGroups": [
+        "Returning",
+        "Defect",
+        "Ironclad",
+        "Necrobinder",
+        "Regent",
+        "Silent",
+        "First Visit"
+      ],
+      "samples": [
+        {
+          "group": "First Visit",
+          "speaker": "ancient",
+          "text": "操り人形が来たのか。\n父様の様子を見てきてくれないか？ 私はもう眠くて…… "
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "おかえり、友よ。 私の“肉”が君の助けになればいいが…… "
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "パエルは眠っている。 彼のいびきで部屋が揺れている。 "
+        },
+        {
+          "group": "Ironclad",
+          "speaker": "ancient",
+          "text": "凄まじい怒りを抱えているな。 私の一部を持っていき、安らぎとしたまえ…… "
+        }
+      ]
+    },
+    {
+      "id": "DARV",
+      "name": "ダーヴ",
+      "epithet": "収集家",
+      "act": null,
+      "description": "…… どこに置いたっけな…… おお！オレのコレクションを見に来たのか！？\nあの山から好きなモンを持ってってくれ！きっと役に立つぜ！",
+      "dialogueGroups": [
+        "Returning",
+        "Defect",
+        "Ironclad",
+        "Necrobinder",
+        "Regent",
+        "Silent",
+        "First Visit"
+      ],
+      "samples": [
+        {
+          "group": "First Visit",
+          "speaker": "ancient",
+          "text": "…… どこに置いたっけな…… おお！オレのコレクションを見に来たのか！？\nあの山から好きなモンを持ってってくれ！きっと役に立つぜ！"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "ほら、この忘れられた宝石を持っていきな！"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "今日は忙しいんでな。\nその山から好きなもんを持っていきな！！"
+        },
+        {
+          "group": "Ironclad",
+          "speaker": "ancient",
+          "text": "炎の戦士がお戻りだな！\nお前さんにぴったりのモンがあるぜ！"
+        }
+      ]
+    },
+    {
+      "id": "TEZCATARA",
+      "name": "テスカタラ",
+      "epithet": "炎を育むもの",
+      "act": "Act 2 - Hive",
+      "description": "あら、お客様ね！ さあ入ってちょうだい、愛しい子！\n今日はテスカタラに何をしてほしいの？",
+      "dialogueGroups": [
+        "Returning",
+        "Defect",
+        "Ironclad",
+        "Necrobinder",
+        "Regent",
+        "Silent",
+        "First Visit"
+      ],
+      "samples": [
+        {
+          "group": "First Visit",
+          "speaker": "ancient",
+          "text": "あら、お客様ね！ さあ入ってちょうだい、愛しい子！\n今日はテスカタラに何をしてほしいの？"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "おかえり、愛しい子よ。 あなたの良くないところを[jitter][b]焼き尽くして[/b][/jitter]あげましょうねえ。"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "さあ入ってちょうだい！ 今日はテスカタラに何をしてほしいのかしら？"
+        },
+        {
+          "group": "Ironclad",
+          "speaker": "ancient",
+          "text": "とっても綺麗に[jitter][b]燃える[/b][/jitter]のね！ さあ入って、入って！"
+        }
+      ]
+    },
+    {
+      "id": "VAKUU",
+      "name": "ヴァクー",
+      "epithet": "最初の悪魔",
+      "act": "Act 3 - Glory",
+      "description": "私に身を委ねなさい。 そうすれば、私と同じくらい恐れられる存在になれますよ。",
+      "dialogueGroups": [
+        "Returning",
+        "Defect",
+        "Ironclad",
+        "Necrobinder",
+        "Regent",
+        "Silent",
+        "First Visit"
+      ],
+      "samples": [
+        {
+          "group": "First Visit",
+          "speaker": "ancient",
+          "text": "私に身を委ねなさい。 そうすれば、私と同じくらい恐れられる存在になれますよ。"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "スパイアで栄光をお求めですか？ あなたにいくつかご提案があるのですが……"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "{Visits}回。 あなたがここへ来るのは{Visits}回目です。"
+        },
+        {
+          "group": "Ironclad",
+          "speaker": "ancient",
+          "text": "こんなにも長い時を経て、再び[sine]あなた[/sine]に会えるとは。"
+        }
+      ]
+    },
+    {
+      "id": "TANX",
+      "name": "タンクス",
+      "epithet": "キメラ王",
+      "act": "Act 3 - Glory",
+      "description": "弱すぎる！ だが見込みはあるな！\nこの武器を使え！！",
+      "dialogueGroups": [
+        "Returning",
+        "Defect",
+        "Ironclad",
+        "Necrobinder",
+        "Regent",
+        "Silent",
+        "First Visit"
+      ],
+      "samples": [
+        {
+          "group": "First Visit",
+          "speaker": "ancient",
+          "text": "弱すぎる！ だが見込みはあるな！\nこの武器を使え！！"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "もっと強くなれ！ そしてオレと戦え！！！"
+        },
+        {
+          "group": "Returning",
+          "speaker": "ancient",
+          "text": "武器はいくらあっても困らねぇ！！"
+        },
+        {
+          "group": "Ironclad",
+          "speaker": "ancient",
+          "text": "見事な剣だな、戦士よ！ もっとたくさん武器を使え！"
+        }
+      ]
+    }
+  ]
+}

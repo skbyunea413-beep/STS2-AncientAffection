@@ -1,0 +1,18 @@
+{
+  "ANCIENT_AFFECTION_CARD_NEOW_STARTING_BREATH.title": "起始吐息",
+  "ANCIENT_AFFECTION_CARD_NEOW_STARTING_BREATH.description": "回复{Heal:diff()}点生命。\n获得{Block:diff()}点[gold]格挡[/gold]。",
+  "ANCIENT_AFFECTION_CARD_NEOW_WHALE_SHADOW.title": "鲸之影",
+  "ANCIENT_AFFECTION_CARD_NEOW_WHALE_SHADOW.description": "对所有敌人造成{Damage:diff()}点伤害。",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORBIDDEN_STRIKE.title": "不被允许的一击",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORBIDDEN_STRIKE.description": "造成{Damage:diff()}点伤害。\n给予{Weak:diff()}层[gold]虚弱[/gold]。\n给予{Vulnerable:diff()}层[gold]易伤[/gold]。",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORGOTTEN_BLESSING.title": "遗忘祝福",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORGOTTEN_BLESSING.description": "获得{Energy:energyIcons()}。\n抽{Cards:diff()}张牌。",
+  "NeowStartingBreath.title": "起始吐息",
+  "NeowStartingBreath.description": "回复{Heal:diff()}点生命。\n获得{Block:diff()}点[gold]格挡[/gold]。",
+  "NeowWhaleShadow.title": "鲸之影",
+  "NeowWhaleShadow.description": "对所有敌人造成{Damage:diff()}点伤害。",
+  "NeowForbiddenStrike.title": "不被允许的一击",
+  "NeowForbiddenStrike.description": "造成{Damage:diff()}点伤害。\n给予{Weak:diff()}层[gold]虚弱[/gold]。\n给予{Vulnerable:diff()}层[gold]易伤[/gold]。",
+  "NeowForgottenBlessing.title": "遗忘祝福",
+  "NeowForgottenBlessing.description": "获得{Energy:energyIcons()}。\n抽{Cards:diff()}张牌。"
+}

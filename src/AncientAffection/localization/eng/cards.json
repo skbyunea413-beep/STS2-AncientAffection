@@ -1,0 +1,18 @@
+{
+  "ANCIENT_AFFECTION_CARD_NEOW_STARTING_BREATH.title": "Starting Breath",
+  "ANCIENT_AFFECTION_CARD_NEOW_STARTING_BREATH.description": "Heal {Heal:diff()} HP.\nGain {Block:diff()} [gold]Block[/gold].",
+  "ANCIENT_AFFECTION_CARD_NEOW_WHALE_SHADOW.title": "Whale's Shadow",
+  "ANCIENT_AFFECTION_CARD_NEOW_WHALE_SHADOW.description": "Deal {Damage:diff()} damage to ALL enemies.",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORBIDDEN_STRIKE.title": "Forbidden Strike",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORBIDDEN_STRIKE.description": "Deal {Damage:diff()} damage.\nApply {Weak:diff()} [gold]Weak[/gold].\nApply {Vulnerable:diff()} [gold]Vulnerable[/gold].",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORGOTTEN_BLESSING.title": "Forgotten Blessing",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORGOTTEN_BLESSING.description": "Gain {Energy:energyIcons()}.\nDraw {Cards:diff()} cards.",
+  "NeowStartingBreath.title": "Starting Breath",
+  "NeowStartingBreath.description": "Heal {Heal:diff()} HP.\nGain {Block:diff()} [gold]Block[/gold].",
+  "NeowWhaleShadow.title": "Whale's Shadow",
+  "NeowWhaleShadow.description": "Deal {Damage:diff()} damage to ALL enemies.",
+  "NeowForbiddenStrike.title": "Forbidden Strike",
+  "NeowForbiddenStrike.description": "Deal {Damage:diff()} damage.\nApply {Weak:diff()} [gold]Weak[/gold].\nApply {Vulnerable:diff()} [gold]Vulnerable[/gold].",
+  "NeowForgottenBlessing.title": "Forgotten Blessing",
+  "NeowForgottenBlessing.description": "Gain {Energy:energyIcons()}.\nDraw {Cards:diff()} cards."
+}

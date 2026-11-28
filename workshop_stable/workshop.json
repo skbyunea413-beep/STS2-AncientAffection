@@ -1,0 +1,16 @@
+{
+  "title": "Ancient Affection",
+  "description": "[h1]고대의존재 호감도 추가 모드[/h1]\n\n이 항목은 Slay the Spire 2 정식 브랜치와 Public Beta 브랜치용 빌드를 같은 워크숍 항목 안에서 제공합니다. 이 설명은 정식 브랜치용 안정 빌드 기준입니다.\n\nSlay the Spire 2의 고대의 존재 이벤트에 프로필 저장형 호감도 상호작용을 추가합니다.\n\n[h1]주요 내용[/h1]\n[list]\n[*][b]캐릭터별 호감도[/b] - 각 고대의 존재는 플레이 캐릭터별로 프로필에 저장되는 호감도를 가집니다.\n[*][b]분기형 고대의 존재 스토리 대화[/b] - 아이언클래드로 니오우·아키텍트·바쿠를 오가는 다분기 서사 대화(바쿠 저항 게이지, 자비 구원 및 영구 말살 분기 포함)를 진행할 수 있습니다.\n[*][b]신규 보스전: 바쿠 (VAKUU_BOSS_FIGHT)[/b] - Spine 4.2.43 애니메이션과 전용 이펙트·사운드가 적용된 최초의 악마 바쿠 대결 이벤트 및 승리 후 서사 복귀를 지원합니다.\n[*][b]호감도 선택지 및 유물 보상[/b] - 고대의 존재 이벤트의 추가 호감도 선택지로 해당 고대의 존재 유물 1개를 얻고 호감도가 변동됩니다.\n[*][b]헌신/총애 유물 & 변화 연출[/b] - 호감도가 오르면 일부 유물 선택지가 반짝이는 연출과 함께 더 강한 커스텀 변형으로 변화합니다.\n[*][b]붉은 선택지[/b] - 낮거나 음수인 호감도에서는 일부 선택지가 적대적인 붉은 선택지로 뒤틀리며, 더 강한 보상과 큰 대가를 동반합니다.\n[/list]\n\n[h1]붉은 유물[/h1]\n[list]\n[*][b]비난[/b] - 덱의 모든 저주를 제거합니다. 10승천 저주인 등반가의 골칫거리도 제거합니다. 저주가 있을 때만 등장합니다.\n[*][b]고문[/b] - 덱에서 카드를 제거합니다.\n[*][b]갈취[/b] - 많은 골드를 얻습니다.\n[*][b]희롱[/b] - 무작위 유물을 여러 개 얻습니다.\n[*]붉은 유물 보상은 막에 따라 증가합니다. 2막은 골드 +400 또는 개수 +2, 3막 이상은 추가로 골드 +400 또는 개수 +2가 적용됩니다.\n[/list]\n\n[h1]대상 고대의 존재[/h1]\n[list]\n[*]니오우\n[*]오로바스\n[*]노누파이페\n[*]파엘\n[*]다브\n[*]테즈카타라\n[*]바쿠\n[*]탄스\n[/list]\n\n[h1]현재 주의점[/h1]\n[list]\n[*]이 모드는 계속 확장 및 밸런스 조정 중입니다.\n[*]한국어, 영어, 중국어 간체, 일본어 로컬라이제이션을 1줄 선택지 및 네이티브 순차 말풍선 기준에 맞춰 전면 정비했습니다.\n[*]멀티플레이에서는 모든 플레이어가 이 모드와 필수 의존 모드를 설치하는 것이 좋습니다.\n[/list]\n\n[h1]설정[/h1]\n[list]\n[*]BaseLib을 구독 중이면 메인 화면의 Mods -> Mod Configuration 메뉴에서 이 모드의 다양한 설정을 바꿀 수 있습니다.\n[*]각 고대의 존재 호감도, 청혼 여부, 니오우 승천 등장 확률, 승천 시 적 배율, 붉은 선택지 표시 여부 등을 조정할 수 있습니다.\n[/list]\n\n[h1]필수 모드[/h1]\n[list]\n[*]BaseLib 3.2.0 이상\n[/list]\n\n[h1]관련 시각 모드[/h1]\n[list]\n[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3747611326]neowSkin[/url]\n[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3748235030]AncientWaifus[/url]\n[/list]\n\n[h1]언어[/h1]\n[list]\n[*]한국어\n[*]영어\n[*]중국어 간체\n[*]일본어\n[/list]\n\n[h1]제작자[/h1]\nnagis\n",
+  "visibility": "public",
+  "changeNote": "[STABLE] Updated for Slay the Spire 2 normal branch 0.107.1 (Public Beta targets 0.114.0). / 0.107.1 정식 브랜치 대응 업데이트 (Public Beta 0.114.0).\n- Per-character affection & Ironclad multi-branch story conversations (Neow / The Architect / Vakuu — Resistance gauge, Mercy vs. permanent Obliteration). / 캐릭터별 호감도 및 아이언클래드 다분기 스토리 대화 추가.\n- New Vakuu Boss Fight (VAKUU_BOSS_FIGHT) with Spine 4.2.43 animations, custom VFX/audio, First Demon pre-combat duel & post-victory resume. / 신규 바쿠 보스전(Spine 4.2.43 애니메이션·이펙트·사운드 및 대결 이벤트) 추가.\n- 1-line option descriptions & native sequential speech bubbles across KR/EN/ZHS/JPN. / 4개 언어 1줄 선택지 및 네이티브 순차 말풍선 개편.\n- Removed STS2-RitsuLib dependency (BaseLib 3.2.0+ only) and custom Godot.Node crash risks. / STS2-RitsuLib 의존성 제거(BaseLib 단독) 및 안정성 개선.",
+  "tags": [
+    "Gameplay",
+    "Relics",
+    "Localization"
+  ],
+  "dependencies": [
+    3737335127
+  ],
+  "descMode": "bbcode",
+  "creditFooter": false
+}

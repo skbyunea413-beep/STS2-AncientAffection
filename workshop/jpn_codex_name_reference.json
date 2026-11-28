@@ -1,0 +1,785 @@
+{
+  "source": "https://spire-codex.com/api",
+  "language": "jpn",
+  "generatedAt": "2026-06-25T16:34:27",
+  "cards": [
+    {
+      "className": "Apotheosis",
+      "codexId": "APOTHEOSIS",
+      "englishName": "Apotheosis",
+      "japaneseName": "神格化"
+    },
+    {
+      "className": "Apparition",
+      "codexId": "APPARITION",
+      "englishName": "Apparition",
+      "japaneseName": "幻姿"
+    },
+    {
+      "className": "Bash",
+      "codexId": "BASH",
+      "englishName": "Bash",
+      "japaneseName": "強打"
+    },
+    {
+      "className": "Break",
+      "codexId": "BREAK",
+      "englishName": "Break",
+      "japaneseName": "破砕"
+    },
+    {
+      "className": "BrightestFlame",
+      "codexId": "BRIGHTEST_FLAME",
+      "englishName": "Brightest Flame",
+      "japaneseName": "極光の炎"
+    },
+    {
+      "className": "Claw",
+      "codexId": "CLAW",
+      "englishName": "Claw",
+      "japaneseName": "爪"
+    },
+    {
+      "className": "Dazed",
+      "codexId": "DAZED",
+      "englishName": "Dazed",
+      "japaneseName": "めまい"
+    },
+    {
+      "className": "DefendIronclad",
+      "codexId": "DEFEND_IRONCLAD",
+      "englishName": "Defend",
+      "japaneseName": "防御"
+    },
+    {
+      "className": "Doubt",
+      "codexId": "DOUBT",
+      "englishName": "Doubt",
+      "japaneseName": "疑念"
+    },
+    {
+      "className": "Dualcast",
+      "codexId": "DUALCAST",
+      "englishName": "Dualcast",
+      "japaneseName": "デュアルキャスト"
+    },
+    {
+      "className": "Enthralled",
+      "codexId": "ENTHRALLED",
+      "englishName": "Enthralled",
+      "japaneseName": "心酔"
+    },
+    {
+      "className": "FallingStar",
+      "codexId": "FALLING_STAR",
+      "englishName": "Falling Star",
+      "japaneseName": "落星"
+    },
+    {
+      "className": "Folly",
+      "codexId": "FOLLY",
+      "englishName": "Folly",
+      "japaneseName": "愚行"
+    },
+    {
+      "className": "Greed",
+      "codexId": "GREED",
+      "englishName": "Greed",
+      "japaneseName": "強欲"
+    },
+    {
+      "className": "Guilty",
+      "codexId": "GUILTY",
+      "englishName": "Guilty",
+      "japaneseName": "罪悪感"
+    },
+    {
+      "className": "Injury",
+      "codexId": "INJURY",
+      "englishName": "Injury",
+      "japaneseName": "怪我"
+    },
+    {
+      "className": "Luminesce",
+      "codexId": "LUMINESCE",
+      "englishName": "Luminesce",
+      "japaneseName": "発光"
+    },
+    {
+      "className": "Maul",
+      "codexId": "MAUL",
+      "englishName": "Maul",
+      "japaneseName": "引き裂き"
+    },
+    {
+      "className": "MeteorShower",
+      "codexId": "METEOR_SHOWER",
+      "englishName": "Meteor Shower",
+      "japaneseName": "流星群"
+    },
+    {
+      "className": "NeowsFury",
+      "codexId": "NEOWS_FURY",
+      "englishName": "Neow's Fury",
+      "japaneseName": "ネオーの怒り"
+    },
+    {
+      "className": "Neutralize",
+      "codexId": "NEUTRALIZE",
+      "englishName": "Neutralize",
+      "japaneseName": "無力化"
+    },
+    {
+      "className": "Protector",
+      "codexId": "PROTECTOR",
+      "englishName": "Protector",
+      "japaneseName": "プロテクター"
+    },
+    {
+      "className": "Quadcast",
+      "codexId": "QUADCAST",
+      "englishName": "Quadcast",
+      "japaneseName": "クアッドキャスト"
+    },
+    {
+      "className": "Relax",
+      "codexId": "RELAX",
+      "englishName": "Relax",
+      "japaneseName": "リラックス"
+    },
+    {
+      "className": "Soot",
+      "codexId": "SOOT",
+      "englishName": "Soot",
+      "japaneseName": "すす"
+    },
+    {
+      "className": "StrikeIronclad",
+      "codexId": "STRIKE_IRONCLAD",
+      "englishName": "Strike",
+      "japaneseName": "ストライク"
+    },
+    {
+      "className": "Suppress",
+      "codexId": "SUPPRESS",
+      "englishName": "Suppress",
+      "japaneseName": "抑圧"
+    },
+    {
+      "className": "Unleash",
+      "codexId": "UNLEASH",
+      "englishName": "Unleash",
+      "japaneseName": "解き放つ"
+    },
+    {
+      "className": "Whistle",
+      "codexId": "WHISTLE",
+      "englishName": "Whistle",
+      "japaneseName": "ホイッスル"
+    },
+    {
+      "className": "Wish",
+      "codexId": "WISH",
+      "englishName": "Wish",
+      "japaneseName": "願い"
+    }
+  ],
+  "relics": [
+    {
+      "className": "AlchemicalCoffer",
+      "codexId": "ALCHEMICAL_COFFER",
+      "englishName": "Alchemical Coffer",
+      "japaneseName": "錬金術の宝庫"
+    },
+    {
+      "className": "ArcaneScroll",
+      "codexId": "ARCANE_SCROLL",
+      "englishName": "Arcane Scroll",
+      "japaneseName": "秘術の巻物"
+    },
+    {
+      "className": "ArchaicTooth",
+      "codexId": "ARCHAIC_TOOTH",
+      "englishName": "Archaic Tooth",
+      "japaneseName": "古代の牙"
+    },
+    {
+      "className": "Astrolabe",
+      "codexId": "ASTROLABE",
+      "englishName": "Astrolabe",
+      "japaneseName": "アストロラーベ"
+    },
+    {
+      "className": "BeautifulBracelet",
+      "codexId": "BEAUTIFUL_BRACELET",
+      "englishName": "Beautiful Bracelet",
+      "japaneseName": "麗しの腕輪"
+    },
+    {
+      "className": "BiiigHug",
+      "codexId": "BIIIG_HUG",
+      "englishName": "Biiig Hug",
+      "japaneseName": "アツアツの愛情"
+    },
+    {
+      "className": "BlackStar",
+      "codexId": "BLACK_STAR",
+      "englishName": "Black Star",
+      "japaneseName": "ブラックスター"
+    },
+    {
+      "className": "BlessedAntler",
+      "codexId": "BLESSED_ANTLER",
+      "englishName": "Blessed Antler",
+      "japaneseName": "祝福の枝角"
+    },
+    {
+      "className": "BloodSoakedRose",
+      "codexId": "BLOOD_SOAKED_ROSE",
+      "englishName": "Blood-Soaked Rose",
+      "japaneseName": "血染めのバラ"
+    },
+    {
+      "className": "BoomingConch",
+      "codexId": "BOOMING_CONCH",
+      "englishName": "Booming Conch",
+      "japaneseName": "轟音のほら貝"
+    },
+    {
+      "className": "BrilliantScarf",
+      "codexId": "BRILLIANT_SCARF",
+      "englishName": "Brilliant Scarf",
+      "japaneseName": "鮮やかなスカーフ"
+    },
+    {
+      "className": "CallingBell",
+      "codexId": "CALLING_BELL",
+      "englishName": "Calling Bell",
+      "japaneseName": "呼びよせる鐘"
+    },
+    {
+      "className": "ChoicesParadox",
+      "codexId": "CHOICES_PARADOX",
+      "englishName": "Choices Paradox",
+      "japaneseName": "選択のジレンマ"
+    },
+    {
+      "className": "Circlet",
+      "codexId": "CIRCLET",
+      "englishName": "Circlet",
+      "japaneseName": "サークレット"
+    },
+    {
+      "className": "Claws",
+      "codexId": "CLAWS",
+      "englishName": "Claws",
+      "japaneseName": "かぎ爪"
+    },
+    {
+      "className": "Crossbow",
+      "codexId": "CROSSBOW",
+      "englishName": "Crossbow",
+      "japaneseName": "クロスボウ"
+    },
+    {
+      "className": "CursedPearl",
+      "codexId": "CURSED_PEARL",
+      "englishName": "Cursed Pearl",
+      "japaneseName": "呪いの真珠"
+    },
+    {
+      "className": "DelicateFrond",
+      "codexId": "DELICATE_FROND",
+      "englishName": "Delicate Frond",
+      "japaneseName": "繊細な葉"
+    },
+    {
+      "className": "DiamondDiadem",
+      "codexId": "DIAMOND_DIADEM",
+      "englishName": "Diamond Diadem",
+      "japaneseName": "ダイヤのティアラ"
+    },
+    {
+      "className": "DistinguishedCape",
+      "codexId": "DISTINGUISHED_CAPE",
+      "englishName": "Distinguished Cape",
+      "japaneseName": "気高いケープ"
+    },
+    {
+      "className": "Driftwood",
+      "codexId": "DRIFTWOOD",
+      "englishName": "Driftwood",
+      "japaneseName": "流木"
+    },
+    {
+      "className": "DustyTome",
+      "codexId": "DUSTY_TOME",
+      "englishName": "Dusty Tome",
+      "japaneseName": "薄汚れた本"
+    },
+    {
+      "className": "Ectoplasm",
+      "codexId": "ECTOPLASM",
+      "englishName": "Ectoplasm",
+      "japaneseName": "エクトプラズム"
+    },
+    {
+      "className": "ElectricShrymp",
+      "codexId": "ELECTRIC_SHRYMP",
+      "englishName": "Electric Shrymp",
+      "japaneseName": "電気エビ"
+    },
+    {
+      "className": "EmptyCage",
+      "codexId": "EMPTY_CAGE",
+      "englishName": "Empty Cage",
+      "japaneseName": "空っぽの檻"
+    },
+    {
+      "className": "Fiddle",
+      "codexId": "FIDDLE",
+      "englishName": "Fiddle",
+      "japaneseName": "フィドル"
+    },
+    {
+      "className": "FishingRod",
+      "codexId": "FISHING_ROD",
+      "englishName": "Fishing Rod",
+      "japaneseName": "釣り竿"
+    },
+    {
+      "className": "FurCoat",
+      "codexId": "FUR_COAT",
+      "englishName": "Fur Coat",
+      "japaneseName": "毛皮のコート"
+    },
+    {
+      "className": "GlassEye",
+      "codexId": "GLASS_EYE",
+      "englishName": "Glass Eye",
+      "japaneseName": "ガラスの眼"
+    },
+    {
+      "className": "Glitter",
+      "codexId": "GLITTER",
+      "englishName": "Glitter",
+      "japaneseName": "ラメ"
+    },
+    {
+      "className": "GoldenCompass",
+      "codexId": "GOLDEN_COMPASS",
+      "englishName": "Golden Compass",
+      "japaneseName": "黄金の羅針盤"
+    },
+    {
+      "className": "GoldenPearl",
+      "codexId": "GOLDEN_PEARL",
+      "englishName": "Golden Pearl",
+      "japaneseName": "黄金の真珠"
+    },
+    {
+      "className": "HeftyTablet",
+      "codexId": "HEFTY_TABLET",
+      "englishName": "Hefty Tablet",
+      "japaneseName": "重い石板"
+    },
+    {
+      "className": "IronClub",
+      "codexId": "IRON_CLUB",
+      "englishName": "Iron Club",
+      "japaneseName": "アイアンクラブ"
+    },
+    {
+      "className": "JeweledMask",
+      "codexId": "JEWELED_MASK",
+      "englishName": "Jeweled Mask",
+      "japaneseName": "宝飾の仮面"
+    },
+    {
+      "className": "JewelryBox",
+      "codexId": "JEWELRY_BOX",
+      "englishName": "Jewelry Box",
+      "japaneseName": "宝石箱"
+    },
+    {
+      "className": "Kaleidoscope",
+      "codexId": "KALEIDOSCOPE",
+      "englishName": "Kaleidoscope",
+      "japaneseName": "万華鏡"
+    },
+    {
+      "className": "LargeCapsule",
+      "codexId": "LARGE_CAPSULE",
+      "englishName": "Large Capsule",
+      "japaneseName": "大きなカプセル"
+    },
+    {
+      "className": "LavaRock",
+      "codexId": "LAVA_ROCK",
+      "englishName": "Lava Rock",
+      "japaneseName": "溶岩石"
+    },
+    {
+      "className": "LeadPaperweight",
+      "codexId": "LEAD_PAPERWEIGHT",
+      "englishName": "Lead Paperweight",
+      "japaneseName": "鉛の文鎮"
+    },
+    {
+      "className": "LeafyPoultice",
+      "codexId": "LEAFY_POULTICE",
+      "englishName": "Leafy Poultice",
+      "japaneseName": "薬草の湿布"
+    },
+    {
+      "className": "LoomingFruit",
+      "codexId": "LOOMING_FRUIT",
+      "englishName": "Looming Fruit",
+      "japaneseName": "巨大なフルーツ"
+    },
+    {
+      "className": "LordsParasol",
+      "codexId": "LORDS_PARASOL",
+      "englishName": "Lord's Parasol",
+      "japaneseName": "王のパラソル"
+    },
+    {
+      "className": "LostCoffer",
+      "codexId": "LOST_COFFER",
+      "englishName": "Lost Coffer",
+      "japaneseName": "失われし金庫"
+    },
+    {
+      "className": "MassiveScroll",
+      "codexId": "MASSIVE_SCROLL",
+      "englishName": "Massive Scroll",
+      "japaneseName": "巨大な巻物"
+    },
+    {
+      "className": "MeatCleaver",
+      "codexId": "MEAT_CLEAVER",
+      "englishName": "Meat Cleaver",
+      "japaneseName": "肉切り包丁"
+    },
+    {
+      "className": "MusicBox",
+      "codexId": "MUSIC_BOX",
+      "englishName": "Music Box",
+      "japaneseName": "オルゴール"
+    },
+    {
+      "className": "NeowsBones",
+      "codexId": "NEOWS_BONES",
+      "englishName": "Neow's Bones",
+      "japaneseName": "ネオーの骨"
+    },
+    {
+      "className": "NeowsTalisman",
+      "codexId": "NEOWS_TALISMAN",
+      "englishName": "Neow's Talisman",
+      "japaneseName": "ネオーのタリスマン"
+    },
+    {
+      "className": "NeowsTorment",
+      "codexId": "NEOWS_TORMENT",
+      "englishName": "Neow's Torment",
+      "japaneseName": "ネオーの苦悶"
+    },
+    {
+      "className": "NewLeaf",
+      "codexId": "NEW_LEAF",
+      "englishName": "New Leaf",
+      "japaneseName": "若葉"
+    },
+    {
+      "className": "NutritiousOyster",
+      "codexId": "NUTRITIOUS_OYSTER",
+      "englishName": "Nutritious Oyster",
+      "japaneseName": "栄養満点のカキ"
+    },
+    {
+      "className": "NutritiousSoup",
+      "codexId": "NUTRITIOUS_SOUP",
+      "englishName": "Nutritious Soup",
+      "japaneseName": "栄養満点のスープ"
+    },
+    {
+      "className": "PaelsBlood",
+      "codexId": "PAELS_BLOOD",
+      "englishName": "Pael's Blood",
+      "japaneseName": "パエルの血"
+    },
+    {
+      "className": "PaelsClaw",
+      "codexId": "PAELS_CLAW",
+      "englishName": "Pael's Claw",
+      "japaneseName": "パエルの爪"
+    },
+    {
+      "className": "PaelsEye",
+      "codexId": "PAELS_EYE",
+      "englishName": "Pael's Eye",
+      "japaneseName": "パエルの眼"
+    },
+    {
+      "className": "PaelsFlesh",
+      "codexId": "PAELS_FLESH",
+      "englishName": "Pael's Flesh",
+      "japaneseName": "パエルの肉"
+    },
+    {
+      "className": "PaelsGrowth",
+      "codexId": "PAELS_GROWTH",
+      "englishName": "Pael's Growth",
+      "japaneseName": "パエルの膿"
+    },
+    {
+      "className": "PaelsHorn",
+      "codexId": "PAELS_HORN",
+      "englishName": "Pael's Horn",
+      "japaneseName": "パエルの角"
+    },
+    {
+      "className": "PaelsLegion",
+      "codexId": "PAELS_LEGION",
+      "englishName": "Pael's Legion",
+      "japaneseName": "パエルの肉兵"
+    },
+    {
+      "className": "PaelsTears",
+      "codexId": "PAELS_TEARS",
+      "englishName": "Pael's Tears",
+      "japaneseName": "パエルの涙"
+    },
+    {
+      "className": "PaelsTooth",
+      "codexId": "PAELS_TOOTH",
+      "englishName": "Pael's Tooth",
+      "japaneseName": "パエルの歯"
+    },
+    {
+      "className": "PaelsWing",
+      "codexId": "PAELS_WING",
+      "englishName": "Pael's Wing",
+      "japaneseName": "パエルの翼"
+    },
+    {
+      "className": "PandorasBox",
+      "codexId": "PANDORAS_BOX",
+      "englishName": "Pandora's Box",
+      "japaneseName": "パンドラの箱"
+    },
+    {
+      "className": "PhialHolster",
+      "codexId": "PHIAL_HOLSTER",
+      "englishName": "Phial Holster",
+      "japaneseName": "薬瓶のホルスター"
+    },
+    {
+      "className": "PhilosophersStone",
+      "codexId": "PHILOSOPHERS_STONE",
+      "englishName": "Philosopher's Stone",
+      "japaneseName": "賢者の石"
+    },
+    {
+      "className": "Pomander",
+      "codexId": "POMANDER",
+      "englishName": "Pomander",
+      "japaneseName": "ポマンダー"
+    },
+    {
+      "className": "PrecariousShears",
+      "codexId": "PRECARIOUS_SHEARS",
+      "englishName": "Precarious Shears",
+      "japaneseName": "危険な大鋏"
+    },
+    {
+      "className": "PreciseScissors",
+      "codexId": "PRECISE_SCISSORS",
+      "englishName": "Precise Scissors",
+      "japaneseName": "精密なハサミ"
+    },
+    {
+      "className": "PreservedFog",
+      "codexId": "PRESERVED_FOG",
+      "englishName": "Preserved Fog",
+      "japaneseName": "瓶詰めの霧"
+    },
+    {
+      "className": "PrismaticGem",
+      "codexId": "PRISMATIC_GEM",
+      "englishName": "Prismatic Gem",
+      "japaneseName": "プリズムジェム"
+    },
+    {
+      "className": "PumpkinCandle",
+      "codexId": "PUMPKIN_CANDLE",
+      "englishName": "Pumpkin Candle",
+      "japaneseName": "カボチャのキャンドル"
+    },
+    {
+      "className": "RadiantPearl",
+      "codexId": "RADIANT_PEARL",
+      "englishName": "Radiant Pearl",
+      "japaneseName": "光り輝く真珠"
+    },
+    {
+      "className": "RunicPyramid",
+      "codexId": "RUNIC_PYRAMID",
+      "englishName": "Runic Pyramid",
+      "japaneseName": "ルーンのピラミッド"
+    },
+    {
+      "className": "Sai",
+      "codexId": "SAI",
+      "englishName": "Sai",
+      "japaneseName": "釵"
+    },
+    {
+      "className": "SandCastle",
+      "codexId": "SAND_CASTLE",
+      "englishName": "Sand Castle",
+      "japaneseName": "砂の城"
+    },
+    {
+      "className": "ScrollBoxes",
+      "codexId": "SCROLL_BOXES",
+      "englishName": "Scroll Boxes",
+      "japaneseName": "巻物箱"
+    },
+    {
+      "className": "SealOfGold",
+      "codexId": "SEAL_OF_GOLD",
+      "englishName": "Seal of Gold",
+      "japaneseName": "黄金の印章"
+    },
+    {
+      "className": "SereTalon",
+      "codexId": "SERE_TALON",
+      "englishName": "Sere Talon",
+      "japaneseName": "干からびた爪"
+    },
+    {
+      "className": "SignetRing",
+      "codexId": "SIGNET_RING",
+      "englishName": "Signet Ring",
+      "japaneseName": "シグネットリング"
+    },
+    {
+      "className": "SilkenTress",
+      "codexId": "SILKEN_TRESS",
+      "englishName": "Silken Tress",
+      "japaneseName": "絹の髪束"
+    },
+    {
+      "className": "SilverCrucible",
+      "codexId": "SILVER_CRUCIBLE",
+      "englishName": "Silver Crucible",
+      "japaneseName": "銀のるつぼ"
+    },
+    {
+      "className": "SmallCapsule",
+      "codexId": "SMALL_CAPSULE",
+      "englishName": "Small Capsule",
+      "japaneseName": "小さなカプセル"
+    },
+    {
+      "className": "SneckoEye",
+      "codexId": "SNECKO_EYE",
+      "englishName": "Snecko Eye",
+      "japaneseName": "スネッコアイ"
+    },
+    {
+      "className": "Sozu",
+      "codexId": "SOZU",
+      "englishName": "Sozu",
+      "japaneseName": "ししおどし"
+    },
+    {
+      "className": "SpikedGauntlets",
+      "codexId": "SPIKED_GAUNTLETS",
+      "englishName": "Spiked Gauntlets",
+      "japaneseName": "トゲ付きガントレット"
+    },
+    {
+      "className": "StoneHumidifier",
+      "codexId": "STONE_HUMIDIFIER",
+      "englishName": "Stone Humidifier",
+      "japaneseName": "石の加湿器"
+    },
+    {
+      "className": "Storybook",
+      "codexId": "STORYBOOK",
+      "englishName": "Storybook",
+      "japaneseName": "絵本"
+    },
+    {
+      "className": "TanxsWhistle",
+      "codexId": "TANXS_WHISTLE",
+      "englishName": "Tanx's Whistle",
+      "japaneseName": "タンクスのホイッスル"
+    },
+    {
+      "className": "ThrowingAxe",
+      "codexId": "THROWING_AXE",
+      "englishName": "Throwing Axe",
+      "japaneseName": "手投げ斧"
+    },
+    {
+      "className": "ToastyMittens",
+      "codexId": "TOASTY_MITTENS",
+      "englishName": "Toasty Mittens",
+      "japaneseName": "あったか手袋"
+    },
+    {
+      "className": "ToyBox",
+      "codexId": "TOY_BOX",
+      "englishName": "Toy Box",
+      "japaneseName": "おもちゃ箱"
+    },
+    {
+      "className": "TriBoomerang",
+      "codexId": "TRI_BOOMERANG",
+      "englishName": "Tri-Boomerang",
+      "japaneseName": "三又ブーメラン"
+    },
+    {
+      "className": "VelvetChoker",
+      "codexId": "VELVET_CHOKER",
+      "englishName": "Velvet Choker",
+      "japaneseName": "ベルベットチョーカー"
+    },
+    {
+      "className": "VeryHotCocoa",
+      "codexId": "VERY_HOT_COCOA",
+      "englishName": "Very Hot Cocoa",
+      "japaneseName": "激熱ココア"
+    },
+    {
+      "className": "WarHammer",
+      "codexId": "WAR_HAMMER",
+      "englishName": "War Hammer",
+      "japaneseName": "ウォーハンマー"
+    },
+    {
+      "className": "WhisperingEarring",
+      "codexId": "WHISPERING_EARRING",
+      "englishName": "Whispering Earring",
+      "japaneseName": "囁きのイヤリング"
+    },
+    {
+      "className": "WingedBoots",
+      "codexId": "WINGED_BOOTS",
+      "englishName": "Winged Boots",
+      "japaneseName": "空飛ぶ靴"
+    },
+    {
+      "className": "YummyCookie",
+      "codexId": "YUMMY_COOKIE",
+      "englishName": "Yummy Cookie",
+      "japaneseName": "おいしいクッキー"
+    }
+  ],
+  "missingCards": [],
+  "missingRelics": []
+}

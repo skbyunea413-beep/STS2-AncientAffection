@@ -1,0 +1,5 @@
+{
+  "RedAscensionHardenedShellPower.title": "단단한 껍질",
+  "RedAscensionHardenedShellPower.description": "한 턴에 잃을 수 있는 체력이 {Amount} 이하로 제한됩니다.",
+  "RedAscensionReaperFormPower.description": "공격으로 막지 못한 피해를 줄 때, 그 피해만큼 [gold]종말[/gold]을 부여합니다."
+}

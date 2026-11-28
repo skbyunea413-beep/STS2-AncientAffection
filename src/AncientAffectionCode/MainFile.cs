@@ -1,12 +1,5 @@
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
-using MegaCrit.Sts2.Core.Models.Events;
-using STS2RitsuLib;
-using STS2RitsuLib.Content;
-using STS2RitsuLib.Unlocks;
-using STS2RitsuLib.Scaffolding.Characters;
-using STS2RitsuLib.Scaffolding.Content;
-using STS2RitsuLib.Timeline.Scaffolding;
 
 namespace AncientAffection;
 
@@ -19,22 +12,38 @@ public sealed class MainFile
 
     public static void Initialize()
     {
+        AncientAffectionDiagnostics.LogStartup();
+        InputMapCompatibilityPatch.EnsureControllerActionAliases();
         AncientAffectionStore.RegisterDataStore();
+        AncientAffectionModConfig.Register();
 
         if (!_isPatched)
         {
+            AncientAffectionOptionInjector.Register(NeowAffectionOption.Rule);
+            AncientAffectionOptionInjector.Register(OrobasAffectionOption.Rule);
+            AncientAffectionOptionInjector.Register(NonupeipeAffectionOption.Rule);
+            AncientAffectionOptionInjector.Register(PaelAffectionOption.Rule);
+            AncientAffectionOptionInjector.Register(DarvAffectionOption.Rule);
+            AncientAffectionOptionInjector.Register(TezcataraAffectionOption.Rule);
+            AncientAffectionOptionInjector.Register(VakuuAffectionOption.Rule);
+            AncientAffectionOptionInjector.Register(TanxAffectionOption.Rule);
+
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, MarriageRingRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, NeowAidRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, HellNeowAidRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, NeowGiftRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, OrobasGiftRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, NonupeipeGiftRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, PaelGiftRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, DarvGiftRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, TezcataraGiftRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, VakuuGiftRelic>();
+            ModHelper.AddModelToPool<AncientAffectionRelicPool, TanxGiftRelic>();
+
+            AncientWaifusCompat.Initialize();
+
             new Harmony($"{ModId}.harmony").PatchAll(typeof(MainFile).Assembly);
             _isPatched = true;
         }
-
-        RitsuLibFramework.CreateContentPack(ModId)
-            .AncientOption<Neow>(NeowAffectionOption.Rule)
-            .AncientOption<Orobas>(OrobasAffectionOption.Rule)
-            .AncientOption<Nonupeipe>(NonupeipeAffectionOption.Rule)
-            .AncientOption<Pael>(PaelAffectionOption.Rule)
-            .AncientOption<Darv>(DarvAffectionOption.Rule)
-            .AncientOption<Tezcatara>(TezcataraAffectionOption.Rule)
-            .AncientOption<Vakuu>(VakuuAffectionOption.Rule)
-            .Apply();
     }
 }

@@ -270,11 +270,32 @@ def unique_paths(paths: list[Path]) -> list[Path]:
     seen: set[str] = set()
     result: list[Path] = []
     for path in paths:
-        key = str(path).lower()
+        key = os.path.normcase(str(path.expanduser()))
         if key not in seen:
             seen.add(key)
-            result.append(path)
+            result.append(path.expanduser())
     return result
+
+
+def decode_vdf_path(raw: str) -> Path:
+    if os.name == "nt":
+        raw = raw.replace("\\\\", "\\")
+    return Path(raw).expanduser()
+
+
+def steam_library_paths_from_vdf(vdf: Path) -> list[Path]:
+    if not vdf.exists():
+        return []
+    text = vdf.read_text(encoding="utf-8", errors="ignore")
+    libraries: list[Path] = []
+    for line in text.splitlines():
+        stripped = line.strip()
+        if not stripped.startswith('"path"'):
+            continue
+        parts = stripped.split('"')
+        if len(parts) >= 4:
+            libraries.append(decode_vdf_path(parts[3]))
+    return libraries
 
 
 def read_registry_value(root: int, subkey: str, value: str) -> str | None:
@@ -314,7 +335,21 @@ def steam_paths() -> list[Path]:
         steam = read_registry_value(winreg.HKEY_CURRENT_USER, r"Software\Valve\Steam", "SteamPath")
         if steam:
             paths.append(Path(steam))
-    paths.append(Path(r"C:\Program Files (x86)\Steam"))
+        paths.extend(
+            [
+                Path(r"C:\Program Files (x86)\Steam"),
+                Path(r"C:\Program Files\Steam"),
+            ]
+        )
+    elif sys.platform == "darwin":
+        paths.append(Path.home() / "Library" / "Application Support" / "Steam")
+    else:
+        paths.extend(
+            [
+                Path.home() / ".steam" / "steam",
+                Path.home() / ".local" / "share" / "Steam",
+            ]
+        )
     return unique_paths(paths)
 
 
@@ -322,26 +357,27 @@ def steam_library_paths() -> list[Path]:
     libraries: list[Path] = []
     for steam in steam_paths():
         libraries.append(steam)
-        vdf = steam / "steamapps" / "libraryfolders.vdf"
-        if not vdf.exists():
-            continue
-        text = vdf.read_text(encoding="utf-8", errors="ignore")
-        for line in text.splitlines():
-            stripped = line.strip()
-            if not stripped.startswith('"path"'):
-                continue
-            parts = stripped.split('"')
-            if len(parts) >= 4:
-                libraries.append(Path(parts[3].replace("\\\\", "\\")))
-    libraries.append(Path(r"Y:\SteamLibrary"))
+        libraries.extend(steam_library_paths_from_vdf(steam / "steamapps" / "libraryfolders.vdf"))
+    if os.name == "nt":
+        for drive in "DEFGHIJKLMNOPQRSTUVWXYZ":
+            libraries.append(Path(f"{drive}:\\SteamLibrary"))
+    elif sys.platform == "darwin":
+        libraries.append(Path.home() / "Library" / "Application Support" / "Steam")
     return unique_paths(libraries)
 
 
 def looks_like_game_dir(path: Path) -> bool:
     markers = (
         path / "data_sts2_windows_x86_64",
+        path / "data_sts2_macos",
+        path / "data_sts2_macos_x86_64",
+        path / "data_sts2_macos_arm64",
+        path / "data_sts2_linux_x86_64",
+        path / "SlayTheSpire2.app",
+        path / "Slay the Spire 2.app",
         path / "SlayTheSpire2.exe",
         path / "Slay the Spire 2.exe",
+        path / "SlayTheSpire2",
         path / "mods",
     )
     return any(marker.exists() for marker in markers)
@@ -357,7 +393,14 @@ def find_game_path() -> Path:
         if looks_like_game_dir(candidate):
             row("[OK]", "Game", ko("Steam \\ub77c\\uc774\\ube0c\\ub7ec\\ub9ac\\uc5d0\\uc11c \\ucc3e\\uc74c: ") + str(candidate))
             return candidate
-    fail(ko("Slay the Spire 2 \\uc124\\uce58 \\uacbd\\ub85c\\ub97c \\ucc3e\\uc9c0 \\ubabb\\ud588\\uc2b5\\ub2c8\\ub2e4. --mods-dir \\ub85c mods \\ud3f4\\ub354\\ub97c \\uc9c0\\uc815\\ud574 \\uc8fc\\uc138\\uc694."))
+    hints = [
+        str(library / "steamapps" / "common" / GAME_FOLDER)
+        for library in steam_library_paths()
+    ][:5]
+    detail = ko("Slay the Spire 2 \\uc124\\uce58 \\uacbd\\ub85c\\ub97c \\ucc3e\\uc9c0 \\ubabb\\ud588\\uc2b5\\ub2c8\\ub2e4. --mods-dir \\ub85c mods \\ud3f4\\ub354\\ub97c \\uc9c0\\uc815\\ud574 \\uc8fc\\uc138\\uc694.")
+    if hints:
+        detail += "\n" + ko("\\ud655\\uc778\\ud55c \\ud6c4\\ubcf4:") + "\n  " + "\n  ".join(hints)
+    fail(detail)
 
 
 def resolve_mods_dir(requested: str | None) -> Path:
@@ -712,7 +755,7 @@ def install_all(mods_dir: Path, backup_root: Path, force_mod: bool, dry_run: boo
                     if folder.exists():
                         backup_folder(folder, backup_root)
                 installed = install_zip(path, mods_dir, folder_name, expected_id)
-            row("[OK]", label, ko("\\uc124\\uce58 \\uc644\\ub8cc: ") + str(installed))
+                row("[OK]", label, ko("\\uc124\\uce58 \\uc644\\ub8cc: ") + str(installed))
 
     update_mod_dependencies(mods_dir, base_version, ritsu_version, dry_run=False)
     mod_dirs_after = find_installed_mods(mods_dir, MOD_ID, (MOD_FOLDER,))

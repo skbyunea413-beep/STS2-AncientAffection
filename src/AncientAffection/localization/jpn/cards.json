@@ -1,0 +1,18 @@
+{
+  "ANCIENT_AFFECTION_CARD_NEOW_STARTING_BREATH.title": "始まりの息吹",
+  "ANCIENT_AFFECTION_CARD_NEOW_STARTING_BREATH.description": "HPを{Heal:diff()}回復する。\n[gold]ブロック[/gold]を{Block:diff()}得る。",
+  "ANCIENT_AFFECTION_CARD_NEOW_WHALE_SHADOW.title": "鯨の影",
+  "ANCIENT_AFFECTION_CARD_NEOW_WHALE_SHADOW.description": "敵全体に{Damage:diff()}ダメージを与える。",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORBIDDEN_STRIKE.title": "許されざる一撃",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORBIDDEN_STRIKE.description": "{Damage:diff()}ダメージを与える。\n[gold]弱体[/gold]を{Weak:diff()}与える。\n[gold]脆弱[/gold]を{Vulnerable:diff()}与える。",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORGOTTEN_BLESSING.title": "忘れられた祝福",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORGOTTEN_BLESSING.description": "{Energy:energyIcons()}を得る。\nカードを{Cards:diff()}枚引く。",
+  "NeowStartingBreath.title": "始まりの息吹",
+  "NeowStartingBreath.description": "HPを{Heal:diff()}回復する。\n[gold]ブロック[/gold]を{Block:diff()}得る。",
+  "NeowWhaleShadow.title": "鯨の影",
+  "NeowWhaleShadow.description": "敵全体に{Damage:diff()}ダメージを与える。",
+  "NeowForbiddenStrike.title": "許されざる一撃",
+  "NeowForbiddenStrike.description": "{Damage:diff()}ダメージを与える。\n[gold]弱体[/gold]を{Weak:diff()}与える。\n[gold]脆弱[/gold]を{Vulnerable:diff()}与える。",
+  "NeowForgottenBlessing.title": "忘れられた祝福",
+  "NeowForgottenBlessing.description": "{Energy:energyIcons()}を得る。\nカードを{Cards:diff()}枚引く。"
+}

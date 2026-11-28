@@ -1,0 +1,5 @@
+{
+  "RedAscensionHardenedShellPower.title": "Hardened Shell",
+  "RedAscensionHardenedShellPower.description": "HP loss is limited to {Amount} per turn.",
+  "RedAscensionReaperFormPower.description": "When this creature deals unblocked attack damage, apply that much [gold]Doom[/gold]."
+}

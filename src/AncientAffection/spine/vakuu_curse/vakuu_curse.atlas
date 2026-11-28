@@ -1,0 +1,16 @@
+vakuu_curse.png
+size:854,240
+filter:Linear,Linear
+scale:0.5
+curse_seal
+bounds:502,2,238,236
+offsets:5,6,248,248
+glow
+bounds:742,128,110,110
+offsets:9,9,128,128
+ink_1
+bounds:2,25,498,97
+offsets:1,1,500,99
+ink_2
+bounds:2,124,498,114
+offsets:1,1,500,116

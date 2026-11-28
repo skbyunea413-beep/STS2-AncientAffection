@@ -1,0 +1,7 @@
+vakuu_claw.png
+size:454,67
+filter:Linear,Linear
+scale:0.5
+claw_streak
+bounds:2,2,450,63
+offsets:0,0,450,75

@@ -8,3 +8,16 @@ dist/
 *.suo
 *.tmp
 *.bak
+.env
+.env.*
+refs/
+tmp/
+runtime_swaps/
+.claude/
+mod-uploader.log
+*.zip
+workshop/content/*.dll
+workshop/content/*.pck
+workshop_stable/content/*.dll
+workshop_stable/content/*.pck
+*.imp

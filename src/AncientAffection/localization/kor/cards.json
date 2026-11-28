@@ -1,0 +1,18 @@
+{
+  "ANCIENT_AFFECTION_CARD_NEOW_STARTING_BREATH.title": "시작의 숨결",
+  "ANCIENT_AFFECTION_CARD_NEOW_STARTING_BREATH.description": "체력을 {Heal:diff()} 회복합니다.\n[gold]방어도[/gold]를 {Block:diff()} 얻습니다.",
+  "ANCIENT_AFFECTION_CARD_NEOW_WHALE_SHADOW.title": "고래의 그림자",
+  "ANCIENT_AFFECTION_CARD_NEOW_WHALE_SHADOW.description": "모든 적에게 피해를 {Damage:diff()} 줍니다.",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORBIDDEN_STRIKE.title": "허락되지 않은 일격",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORBIDDEN_STRIKE.description": "피해를 {Damage:diff()} 줍니다.\n[gold]약화[/gold]를 {Weak:diff()} 부여합니다.\n[gold]취약[/gold]을 {Vulnerable:diff()} 부여합니다.",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORGOTTEN_BLESSING.title": "잊힌 축복",
+  "ANCIENT_AFFECTION_CARD_NEOW_FORGOTTEN_BLESSING.description": "{Energy:energyIcons()}를 얻습니다.\n카드를 {Cards:diff()}장 뽑습니다.",
+  "NeowStartingBreath.title": "시작의 숨결",
+  "NeowStartingBreath.description": "체력을 {Heal:diff()} 회복합니다.\n[gold]방어도[/gold]를 {Block:diff()} 얻습니다.",
+  "NeowWhaleShadow.title": "고래의 그림자",
+  "NeowWhaleShadow.description": "모든 적에게 피해를 {Damage:diff()} 줍니다.",
+  "NeowForbiddenStrike.title": "허락되지 않은 일격",
+  "NeowForbiddenStrike.description": "피해를 {Damage:diff()} 줍니다.\n[gold]약화[/gold]를 {Weak:diff()} 부여합니다.\n[gold]취약[/gold]을 {Vulnerable:diff()} 부여합니다.",
+  "NeowForgottenBlessing.title": "잊힌 축복",
+  "NeowForgottenBlessing.description": "{Energy:energyIcons()}를 얻습니다.\n카드를 {Cards:diff()}장 뽑습니다."
+}

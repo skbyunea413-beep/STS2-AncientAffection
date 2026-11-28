@@ -1,0 +1,5 @@
+{
+  "RedAscensionHardenedShellPower.title": "硬い殻",
+  "RedAscensionHardenedShellPower.description": "1ターンに失うHPは{Amount}までに制限される。",
+  "RedAscensionReaperFormPower.description": "攻撃でブロックされなかったダメージを与えた時、その値に等しい[gold]破滅[/gold]を与える。"
+}
