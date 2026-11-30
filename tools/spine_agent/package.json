@@ -1,0 +1,11 @@
+{
+  "name": "spine-agent",
+  "version": "0.1.0",
+  "description": "Spine 4.2 toolkit for AI agents: see, measure, edit and check skeletons without the editor GUI.",
+  "type": "module",
+  "bin": { "spine-agent": "cli.mjs" },
+  "dependencies": {
+    "@esotericsoftware/spine-core": "4.2.120",
+    "pngjs": "7.0.0"
+  }
+}
